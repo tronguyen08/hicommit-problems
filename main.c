@@ -17,7 +17,7 @@ int main(void) {
   }
   else{
     tiendien +=k*1734;
-    k = 0
+    k = 0;
   }
   if (k >= 20){
     tiendien += 20*
