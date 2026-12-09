@@ -20,7 +20,12 @@ int main(void) {
     k = 0;
   }
   if (k >= 20){
-    tiendien += 20*
+    tiendien += 20*2014;
+    k -= 50;
+  }
+  else{
+    tiendien +=k*2014;
+    k = 0;
   }
   return 0;
 }
