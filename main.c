@@ -9,5 +9,6 @@ int main(void) {
   } else {
     tien = 1.0 * 15000.0 + 4 * 13000 + (d - 5) * 11000.0;
   }
+  printf("%lld\n", (long long)tien);
   return 0;
 }
