@@ -19,9 +19,9 @@ int main(void) {
     tiendien +=k*1734;
     k = 0;
   }
-  if (k >= 20) {
-    tiendien += 20*2014;
-    k -= 50;
+  if (k >= 100) {
+    tiendien += 100*2014;
+    k -= 100;
   }
   else{
     tiendien +=k*2014;
