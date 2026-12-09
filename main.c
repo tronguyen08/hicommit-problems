@@ -1,11 +1,6 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
-int main() {
+  int main(void) {
+  long long tiendien = 0;
     
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  return 0;
 }
