@@ -1,6 +1,5 @@
 #include <stdio.h>
-
-int main(void) {
+int main() {
   float w, h, bmi;
   scanf("%f %f", &w, &h);
   bmi = (w * 10000.0) / (h * h);
