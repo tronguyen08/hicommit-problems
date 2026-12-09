@@ -1,11 +1,7 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
-int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+int main(void) {
+   double d, tien = 0.0;
+    if (scanf("%lf", &d) != 1)
+}
+  return 0;
 }
