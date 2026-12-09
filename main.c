@@ -4,11 +4,11 @@ int main(void) {
   int k;
   scanf("%d", &k);
   if (k >= 50){
-    tiendien +=50*1678;
+    tiendien +=50LL*1678;
     k -= 50;
   } 
   else{
-    tiendien +=k*1678;
+    tiendien +=1678LL*k;
     k = 0;
   }
   if (k >= 50){
