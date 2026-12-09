@@ -1,11 +1,13 @@
 #include <stdio.h>
 
 int main(void) {
-  float w, h;
+  int w, h, bmi;
   scanf("%f %f", &w, &h);
-
-  float height_m = h /100.0f;
-  float bmi = w
-  }
+  bmi = w/ ((h/100.0)*(h/100.0));
+  if (bmi < 18.5);
+    printf("UNDERWEIGHT");
+  } else if {
+  (bmi >= 18.5 && bmi < 25);
+  printf("NORMAL");
   return 0;
 }
