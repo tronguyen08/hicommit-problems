@@ -2,9 +2,9 @@
 int main() {
   int n;
   int s = 0;
-  scanf("%d", &n);
+  if (scanf("%d", &n) == 1);
   for (int i = 1; i <= n; i++) {
-    s += 1;
+    s += i;
   }
   return 0;
 }
