@@ -6,5 +6,7 @@ int main() {
   for (int i = 1; i <= n; i++) {
     s += i;
   }
+  printf("%d", s);
+}
   return 0;
 }
