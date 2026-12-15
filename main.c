@@ -1,8 +1,9 @@
 #include <stdio.h>
 int main() {
   int p;
-  scanf("%d", &p) {
-    for (int i = 1; i <= p; i); 
+  if (scanf("%d", &n) == 1) {
+    for (int i = 1; i <= n; i++)
   }
+  printf("")
   return 0;
 }
