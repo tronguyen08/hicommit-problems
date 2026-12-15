@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(void) {
   double dtb;
-  scanf("%f", &dtb);
+  scanf("%lf", &dtb);
   if (9.0 >= && dtb <= 10) {
     printf("A");
   } else if (8.0 >= && dtb <= 8.9) {
