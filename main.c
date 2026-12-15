@@ -7,6 +7,6 @@ int main() {
     s += i;
   }
   printf("%d", s);
-}
+  
   return 0;
-}
+}  
