@@ -26,7 +26,8 @@ int main() {
         printf("VALID");
       } else {
         printf("INVALID");
-      } else {
+      } 
+    } else {
       if (d <= 28) {
         printf("VALID");
       } else {
