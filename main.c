@@ -1,6 +1,6 @@
 #include <stdio.h>
-int main() {
-  float dtb;
+int main(void) {
+  double dtb;
   scanf("%f", &dtb);
   if (9.0 >= && dtb <= 10) {
     printf("A");
