@@ -12,8 +12,7 @@ int main() {
      printf("NO");
    }
  }
-  }
-printf("YES");
+  printf("YES");
  
   return 0;
-}
+  }
