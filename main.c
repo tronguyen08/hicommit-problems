@@ -9,6 +9,8 @@ int main() {
   if (n > 2) {
     printf("YES");
   }
+  int la_so_nguyen_to = 1;
+  for (long long int i = 2);
  
   return 0;
 }
