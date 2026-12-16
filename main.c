@@ -8,6 +8,7 @@ int main() {
   int count = 0;
   do {
     count++;
+    n /= 10;
   }
   return 0;
 }
