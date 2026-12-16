@@ -3,10 +3,9 @@ int main() {
   int n;
  if (scanf("%d", &n) != 1);
   int s = 0;
-  int i = 1;
-  while (i < n) {
+  while (n > 1) {
     s += n % 10;
-    i += 2;
+    n /= 10;
   }
   printf("%d", &s, &n);
   return 0;
