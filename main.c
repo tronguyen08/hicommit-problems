@@ -9,7 +9,7 @@ int main() {
   if (n > 2) {
     printf("YES");
   }
-  for (long long int i = 2; i <= sqrt(n); i++ ) {
+  for (long long int i = 2, i++ ) {
     if (n % i == 0) {
       printf("NO");
     }
