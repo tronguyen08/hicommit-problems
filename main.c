@@ -5,13 +5,16 @@ int main() {
   if (scanf("%d", &n) != 1);
   if (n < 2) {
     printf("NO");
+    return 0;
   }
   if (n > 2) {
     printf("YES");
+    return 0;
   }
-  for (long long int i = 2, i++ ) {
+  for (int i = 2; i++ ) {
     if (n % i == 0) {
       printf("NO");
+      return 0;
     }
   }
   printf("YES");
