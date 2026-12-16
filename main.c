@@ -8,6 +8,7 @@ int main() {
   do {
     count++;
     n /= 10;
-  }
+  } while
+    printf("%d", count);
   return 0;
 }
