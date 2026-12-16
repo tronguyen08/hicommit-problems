@@ -2,12 +2,12 @@
 #include <math.h>
 int main() {
   int n;
-  if (scanf("%d", &n) != 1);
+  scanf("%d", &n);
   if (n < 2) {
     printf("NO");
     return 0;
   }
- for (int = 2; i < n; i++) {
+ for (int i = 2; i < n; i++) {
    if (n % i == 0) {
      printf("NO");
    }
