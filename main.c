@@ -11,7 +11,7 @@ int main() {
     printf("YES");
     return 0;
   }
-  for (int i = 2; i++ ) {
+  for (int i = 2, i++ ) {
     if (n % i == 0) {
       printf("NO");
       return 0;
