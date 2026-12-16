@@ -8,6 +8,6 @@ int main() {
     s += i;
     i += 2;
   }
-  printf("%d", &s);
+  printf("%d", &s, &n);
   return 0;
 }
