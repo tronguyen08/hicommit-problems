@@ -7,17 +7,13 @@ int main() {
     printf("NO");
     return 0;
   }
-  if (n > 2) {
-    printf("YES");
-    return 0;
+ for (int = 2; i < n; i++) {
+   if (n % i == 0) {
+     printf("NO");
+   }
+ }
   }
-  for (int i = 2, i++ ) {
-    if (n % i == 0) {
-      printf("NO");
-      return 0;
-    }
-  }
-  printf("YES");
+printf("YES");
  
   return 0;
 }
