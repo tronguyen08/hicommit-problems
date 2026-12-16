@@ -7,11 +7,11 @@ int main() {
   for (int i = 0; i < n; i++) {
     scanf("%d", &i);
     if (i > 0) {
-      a++
+      a++;
     } else if (i < 0) {
-      b++
+      b++;
     } else {
-      c++
+      c++;
     }
   }
   return 0;
