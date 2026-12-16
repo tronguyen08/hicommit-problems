@@ -6,6 +6,9 @@ int main() {
   if (n < 2) {
     printf("NO");
   }
+  if (n > 2) {
+    printf("YES");
+  }
  
   return 0;
 }
