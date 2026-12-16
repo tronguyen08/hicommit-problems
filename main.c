@@ -5,10 +5,10 @@ int main() {
     return 0;
   }
   for (int i = 0; i < n; i++) {
-    scanf("%d", &x);
-    if (x > 0) {
+    scanf("%d", &i);
+    if (i > 0) {
       a++
-    } else if (x < 0) {
+    } else if (i < 0) {
       b++
     } else {
       c++
